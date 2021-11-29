@@ -1,4 +1,4 @@
 # Quick Start
 ## Download
 * [Latest](https://github.com/jlbabilino/json/releases/latest)
-* [JitPack](https://jitpack.io/#jlbabilino/json)
+* For importing in Gradle/Maven [JitPack](https://jitpack.io/#jlbabilino/json)
