@@ -1,1 +1,3 @@
---
+JSON Serialization is the process where a Java object is converted to JSON data. Serialization can be used along with parsing, exporting, and deserialization to make a complete file-to-object conversion system that is extremely useful in many applications. The class, `JSONSerializer`, contains static methods that can serialize any Java object. An object goes through several type checks until the appropriate serialization method is determined.
+
+# 
