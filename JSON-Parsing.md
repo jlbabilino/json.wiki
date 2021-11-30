@@ -1,1 +1,1 @@
---
+Parsing is the process of converting a JSON in Java `String` form to a `JSON` or `JSONEntry` object in the library. The `JSONParser` class contains static methods that can serialize `String` data to both `JSON` and `JSONEntry`. 
