@@ -3,10 +3,10 @@ Unlike JSON parsing, JSON exporting does not have a class in this library associ
 # Exporting Basics
 JSON can be exported both with formatting, or default options can be used. Format options are indicated with an encoded `int` value, which is explained further in the next section.
 
-## Exporting with Custom Formatting
-### `JSON`
+## Exporting `JSON`
 A `JSON` can be exported using the `exportJSON()` methods. The zero-argument method uses the default format code, `JSONFormat.DEFAULT_FORMAT_CODE`. Custom settings can be used with the single `int` argument method.
-### `JSONEntry`
+
+## Exporting `JSONEntry`
 A `JSONEntry` can be exported using the `toJSONText()` methods. There are three methods, but only the `toJSONText()` and `toJSONText(int) method should be used. The zero-argument method uses the default format code, and the single `int` argument method accepts custom settings.
 
 
