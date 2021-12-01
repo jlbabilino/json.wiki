@@ -5,3 +5,7 @@ This library provides a complete set of tools for working with JSON in Java proj
 You can import this library in your project as a maven dependency with JitPack, or you can manually import it as a Jar.
 * Jar/Source: [Latest](https://github.com/jlbabilino/json/releases/latest)
 * For importing in Gradle/Maven: [JitPack](https://jitpack.io/#jlbabilino/json)
+
+# Docs
+* Check the sidebar for the docs
+* [Javadoc](https://jlbabilino.github.io/json)
