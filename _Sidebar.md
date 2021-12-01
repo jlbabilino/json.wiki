@@ -1,4 +1,7 @@
 * [Home](https://github.com/jlbabilino/json/wiki)
+    * [Latest Release](https://github.com/jlbabilino/json/releases/latest)
+    * [JitPack](https://jitpack.io/#jlbabilino/json)
+    * [Javadoc](https://jlbabilino.github.io/json)
 * [JSON Structure](https://github.com/jlbabilino/json/wiki/JSON-Structure)
     * [JSON Entry](https://github.com/jlbabilino/json/wiki/JSON-Structure#json-entry)
         * [JSON Object](https://github.com/jlbabilino/json/wiki/JSON-Structure#json-object)
@@ -12,16 +15,16 @@
 * [JSON Exporting](https://github.com/jlbabilino/json/wiki/JSON-Exporting)
     * [Summary](https://github.com/jlbabilino/json/wiki/JSON-Exporting#summary)
     * [Exporting Basics](https://github.com/jlbabilino/json/wiki/JSON-Exporting#exporting-basics)
-        * [Exporting JSON]
-        * [Exporting JSONEntry]
-    * [Formatting]
-    * [Format Options]
-        * [Number of Indent Spaces]
-        * [Use Tabs]
-        * [Array Newline Per Item]
-        * [Array Begin on Newline]
-        * [Object Newline Per Item]
-        * [Object Begin on Newline]
+        * [Exporting JSON](https://github.com/jlbabilino/json/wiki/JSON-Exporting#exporting-json)
+        * [Exporting JSONEntry](https://github.com/jlbabilino/json/wiki/JSON-Exporting#exporting-jsonentry)
+    * [Formatting](https://github.com/jlbabilino/json/wiki/JSON-Exporting#formatting)
+        * [Format Options](https://github.com/jlbabilino/json/wiki/JSON-Exporting#format-options)
+            * [Number of Indent Spaces](https://github.com/jlbabilino/json/wiki/JSON-Exporting#number-of-indent-spaces)
+            * [Use Tabs](https://github.com/jlbabilino/json/wiki/JSON-Exporting#use-tabs)
+            * [Array Newline Per Item](https://github.com/jlbabilino/json/wiki/JSON-Exporting#array-newline-per-item)
+            * [Array Begin on Newline](https://github.com/jlbabilino/json/wiki/JSON-Exporting#array-begin-on-newline)
+            * [Object Newline Per Item](https://github.com/jlbabilino/json/wiki/JSON-Exporting#object-newline-per-item)
+            * [Object Begin on Newline](https://github.com/jlbabilino/json/wiki/JSON-Exporting#object-begin-on-newline)
 * [JSON Serialization](https://github.com/jlbabilino/json/wiki/JSON-Serialization)
     * [Serialization Basics](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serialization-basics)
     * [Serializing an object to a JSON](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serializing-an-object-to-a-json)
