@@ -22,4 +22,4 @@ All null values in JSON are identical and contain no information. Therefore, it 
 ***
 
 # JSON Root
-There is exactly one root JSON entry that starts at the beginning of the text. A `JSON` object represents an entire JSON file by holding exactly one root `JSONEntry`. This root entry can be accessed through the `getRoot()` method. These objects are created with Serialization, and they can be exported to text using Exporting.
+There is exactly one root JSON entry that starts at the beginning of the text. A `JSON` object represents an entire JSON file by holding exactly one root `JSONEntry`. This root entry can be accessed through the `getRoot()` method. These objects are created with [Serialization](https://github.com/jlbabilino/json/wiki/JSON-Serialization), and they can be exported to text using [Exporting](https://github.com/jlbabilino/json/wiki/JSON-Exporting).
