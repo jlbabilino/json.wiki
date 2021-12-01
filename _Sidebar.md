@@ -1,5 +1,4 @@
 * [Home](https://github.com/jlbabilino/json/wiki)
-* [Quick Start](https://github.com/jlbabilino/json/wiki/Quick-Start)
 * [JSON Structure](https://github.com/jlbabilino/json/wiki/JSON-Structure)
     * [JSON Entry](https://github.com/jlbabilino/json/wiki/JSON-Structure#json-entry)
         * [JSON Object](https://github.com/jlbabilino/json/wiki/JSON-Structure#json-object)
