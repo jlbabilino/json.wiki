@@ -8,7 +8,7 @@ JSON can be exported both with formatting, or default options can be used. Forma
 A `JSON` can be exported using the `exportJSON()` methods. The zero-argument method uses the default format code, `JSONFormat.DEFAULT_FORMAT_CODE`. Custom settings can be used with the single `int` argument method.
 
 ## Exporting `JSONEntry`
-A `JSONEntry` can be exported using the `toJSONText()` methods. There are three methods, but only the `toJSONText()` and `toJSONText(int) method should be used. The zero-argument method uses the default format code, and the single `int` argument method accepts custom settings.
+A `JSONEntry` can be exported using the `toJSONText()` methods. There are three methods, but only the `toJSONText()` and `toJSONText(int)` method should be used. The zero-argument method uses the default format code, and the single `int` argument method accepts custom settings.
 
 # Formatting
 The string data generated from exporting can be formatted with an binary encoded `int` value that stores formatting options in certain bits that can be obtained through a [bit mask](https://en.wikipedia.org/wiki/Mask_(computing)). `JSONFormat` is the helper class that generates and interprets these `int` format codes for both the user and the internal exporting methods.
