@@ -1,3 +1,4 @@
+# Summary
 Unlike JSON parsing, JSON exporting does not have a class in this library associated with it. The methods for exporting are contained in the JSON structure classes (like `JSONObject`, `JSONNumber`, etc.). To export a `JSONEntry`, use the `toJSONText()` family of methods, and to export a `JSON`, use the `exportJSON()` family of methods.
 
 # Exporting Basics
@@ -8,7 +9,6 @@ A `JSON` can be exported using the `exportJSON()` methods. The zero-argument met
 
 ## Exporting `JSONEntry`
 A `JSONEntry` can be exported using the `toJSONText()` methods. There are three methods, but only the `toJSONText()` and `toJSONText(int) method should be used. The zero-argument method uses the default format code, and the single `int` argument method accepts custom settings.
-
 
 # Formatting
 The string data generated from exporting can be formatted with an binary encoded `int` value that stores formatting options in certain bits that can be obtained through a [bit mask](https://en.wikipedia.org/wiki/Mask_(computing)). `JSONFormat` is the helper class that generates and interprets these `int` format codes for both the user and the internal exporting methods.
