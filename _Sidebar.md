@@ -12,4 +12,8 @@
 * [JSON Parsing](https://github.com/jlbabilino/json/wiki/JSON-Parsing)
 * [JSON Exporting](https://github.com/jlbabilino/json/wiki/JSON-Exporting)
 * [JSON Serialization](https://github.com/jlbabilino/json/wiki/JSON-Serialization)
+    * [Serialization Basics](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serialization-basics
+    * [Serializing an object to a JSON](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serializing-an-object-to-a-json)
+    * [Serializing an object to a JSONEntry](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serializing-an-object-to-a-jsonentry)
+    * [Serialization Methods](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serialization-methods)
 * [JSON Deserialization](https://github.com/jlbabilino/json/wiki/JSON-Deserialization)
