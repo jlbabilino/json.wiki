@@ -29,8 +29,24 @@ These are all the currently modifiable format options when exporting JSON. Each 
 
 ### Array Newline Per Item
 * A boolean value that indicates whether a line break should be inserted between each item in a JSON array. If line breaks are not inserted between each item, all items will be placed on the same line. The one exception to this is if there is an item in the array that has line breaks inside of it, they will not necessarily be on the same line.
-* The method `arrayNewlinePerItem()` returns a `boolean` value. If `true`, exported JSON arrays will use insert line breaks between each item, otherwise each item will be placed on the same line.
+* The method `arrayNewlinePerItem()` returns a `boolean` value. If `true`, exported JSON arrays will insert line breaks between each item, otherwise each item will be placed on the same line.
+* Bit Mask: `000100000`
+* If this bit is `0`, this setting is false, and if `1`, this setting is true.
 
 ### Array Begin on Newline
-* 
-`JSONEntry` and `JSON` both have zero-argument export methods that use the default formatting options, which are accessible by 
+* A boolean value that indicates whether the beginning of a JSON array should be placed on after a line break. This means the opening square bracket `[` will be placed after a line break instead of on the same line where the array begins.
+* The method `arrayBeginOnNewline()` returns a `boolean` value. If `true`, exported JSON arrays will be placed on newlines, otherwise the opening of the array will be placed on the line the array begins on.
+* Bit Mask: `001000000`
+* If this bit is `0`, this setting is false, and if `1`, this setting is true.
+
+### Object Newline Per Item
+* A boolean value that indicates whether a line break should be inserted between each item in a JSON object. If line breaks are not inserted between each item, all items will be placed on the same line. The one exception to this is if there is an item in the object that has line breaks inside of it, they will not necessarily be on the same line.
+* The method `objectNewlinePerItem()` returns a `boolean` value. If `true`, exported JSON objects will insert line breaks between each item, otherwise each item will be placed on the same line.
+* Bit Mask: `010000000`
+* If this bit is `0`, this setting is false, and if `1`, this setting is true.
+
+### Object Begin on Newline
+* A boolean value that indicates whether the beginning of a JSON object should be placed on after a line break. This means the opening curly brace `{` will be placed after a line break instead of on the same line where the object begins.
+* The method `objectBeginOnNewline()` returns a `boolean` value. If `true`, exported JSON objects will be placed on newlines, otherwise the opening of the array will be placed on the line the array begins on.
+* Bit Mask: `100000000`
+* If this bit is `0`, this setting is false, and if `1`, this setting is true.
