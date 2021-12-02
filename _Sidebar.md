@@ -31,3 +31,4 @@
     * [Serializing an object to a JSONEntry](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serializing-an-object-to-a-jsonentry)
     * [Serialization Methods](https://github.com/jlbabilino/json/wiki/JSON-Serialization#serialization-methods)
 * [JSON Deserialization](https://github.com/jlbabilino/json/wiki/JSON-Deserialization)
+    * [Type Markers](https://github.com/jlbabilino/json/wiki/Type-Markers)
