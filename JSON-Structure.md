@@ -1,3 +1,5 @@
+This library contains several classes to represent data structures in JSON. It is important to be familiar with these objects to better understand the functional aspects of this library.
+
 # JSON Entry
 As explained in the previous page, JSON is structured recursively. A `JSONEntry` object is used to hold one of the six types of JSON structures (as enumerated by `JSONEntry.JSONType`) that can be nested together. `JSONEntry` is an abstract class with subtypes `JSONObject`, `JSONArray`, `JSONBoolean`, `JSONNumber`, `JSONString`, `JSONNull`. These types are immutable and should never be constructed by the user, as [Parsing](https://github.com/jlbabilino/json/wiki/JSON-Parsing) or [Serialization](https://github.com/jlbabilino/json/wiki/JSON-Serialization) should be used to create JSON data. Here are summaries of each type of JSON Entry:
 
@@ -18,8 +20,6 @@ JSON strings are stored in this library with `JSONString`. The unescaped string 
 
 ## JSON Null
 All null values in JSON are identical and contain no information. Therefore, it is much simpler to represent all null values with one Java object that can be shared. This allows for checking of null values by using the `==` operator, along with the `isNull()` method. This universal `null` object is statically accessible with `JSONNull.NULL`.
-
-***
 
 # JSON Root
 There is exactly one root JSON entry that starts at the beginning of the text. A `JSON` object represents an entire JSON file by holding exactly one root `JSONEntry`. This root entry can be accessed through the `getRoot()` method. These objects are created with [Serialization](https://github.com/jlbabilino/json/wiki/JSON-Serialization), and they can be exported to text using [Exporting](https://github.com/jlbabilino/json/wiki/JSON-Exporting).
