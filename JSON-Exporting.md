@@ -1,5 +1,5 @@
 # Summary
-Unlike JSON parsing, JSON exporting does not have a class in this library associated with it. The methods for exporting are contained in the JSON structure classes (like `JSONObject`, `JSONNumber`, etc.). To export a `JSONEntry`, use the `toJSONText()` family of methods, and to export a `JSON`, use the `exportJSON()` family of methods.
+Unlike [Parsing](https://github.com/jlbabilino/json/wiki/JSON-Parsing), Exporting does not have a class in this library associated with it. The methods for exporting are contained in the JSON structure classes (like `JSONObject`, `JSONNumber`, etc.).
 
 # Exporting Basics
 JSON can be exported both with formatting, or default options can be used. Format options are indicated with an encoded `int` value, which is explained further in the next section.
@@ -8,10 +8,11 @@ JSON can be exported both with formatting, or default options can be used. Forma
 A `JSON` can be exported using the `exportJSON()` methods. The zero-argument method uses the default format code, `JSONFormat.DEFAULT_FORMAT_CODE`. Custom settings can be used with the single `int` argument method.
 
 ## Exporting `JSONEntry`
-A `JSONEntry` can be exported using the `toJSONText()` methods. There are three methods, but only the `toJSONText()` and `toJSONText(int)` method should be used. The zero-argument method uses the default format code, and the single `int` argument method accepts custom settings.
+A `JSONEntry` can be exported using the `toJSONText()` methods. There are three methods, but only the `toJSONText()` and `toJSONText(int)` method should be used. The other method has another `int` parameter for the indentation level, but use of this should be avoided. The zero-argument method uses the default format code, and the single `int` argument method accepts custom settings.
 
 # Formatting
 The string data generated from exporting can be formatted with an binary encoded `int` value that stores formatting options in certain bits that can be obtained through a [bit mask](https://en.wikipedia.org/wiki/Mask_(computing)). `JSONFormat` is the helper class that generates and interprets these `int` format codes for both the user and the internal exporting methods.
+
 ## Format Options
 These are all the currently modifiable format options when exporting JSON. Each option has a set of bits in the `int` format code, indicated by a `1` in the "Bit Mask" bullet of each listed option.
 
