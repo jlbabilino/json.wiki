@@ -1,1 +1,0 @@
-Type Markers are used with Deserialization to convey type information at runtime while still preserving generic type checks.
